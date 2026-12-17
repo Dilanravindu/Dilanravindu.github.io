@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Expenses Tracker – simple daily expense tracker</title>
+<meta name="description" content="Expenses Tracker is a simple app for your daily spending. Scan a bill, see what is left of your salary, and back up to your own Google Drive.">
+<link rel="icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3f6f5,#111413);--card:light-dark(#fff,#1c2120);--ink:light-dark(#1c2826,#e7ecea);--mut:light-dark(#5f6f6c,#9aa8a5);--acc:#1f8f80;--deep:#115e55}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--acc)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--acc);color:#fff}
+header .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:32px;align-items:center;padding-top:56px;padding-bottom:0}
+.brand{display:flex;align-items:center;gap:14px;font-weight:700;font-size:20px}
+.brand img{width:52px;height:52px;border-radius:14px}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:28px 0 16px}
+header p{font-size:19px;max-width:34ch;color:#e3f4f1;margin:0 0 28px}
+.phones{display:flex;gap:14px;justify-content:center;align-self:end}
+.phones img{width:min(46%,230px);border-radius:22px 22px 0 0;box-shadow:0 10px 40px rgba(0,0,0,.25);display:block}
+.phones img+img{margin-top:40px}
+.cta{display:inline-block;background:#fff;color:var(--deep);font-weight:700;padding:13px 22px;border-radius:14px;text-decoration:none;margin-bottom:56px}
+@media(max-width:760px){header .wrap{grid-template-columns:1fr}.phones img{width:44%}}
+</style>
+<header>
+  <div class="wrap">
+    <div>
+      <div class="brand"><img src="img/icon.png" alt="">Expenses Tracker</div>
+      <h1>Know what's left of your salary, every day.</h1>
+      <p>A simple expense tracker for people who found the others too complicated. Scan a bill, and the app does the maths.</p>
+      <a class="cta" href="#features">See what it does</a>
+    </div>
+    <div class="phones">
+      <img src="img/main.jpg" alt="Main screen: money left this month, salary, fixed costs and installments">
+      <img src="img/scan.jpg" alt="Scanning a bill fills in the total, the shop and the category">
+    </div>
+  </div>
+</header>
+
+<style>
+#features{padding:56px 0}
+h2{font-size:30px;line-height:1.15;margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.f{background:var(--card);border-radius:18px;padding:20px 22px}
+.f h3{margin:0 0 6px;font-size:18px}
+.f p{margin:0;color:var(--mut);font-size:16px}
+</style>
+<section id="features">
+  <div class="wrap">
+    <h2>What the app does</h2>
+    <div class="grid">
+      <div class="f"><h3>📷 Scan a bill</h3><p>Take a photo of a receipt. The total, the shop and the category are read on your phone and filled in for you.</p></div>
+      <div class="f"><h3>💶 Salary minus everything</h3><p>Enter your salary once. Fixed costs (rent, health insurance, travel card, gym) and installments are taken off automatically, so you see what is really left and how much you can spend per day.</p></div>
+      <div class="f"><h3>🎯 Budgets</h3><p>Set a monthly limit per category and get a warning at 80% and 100%. A chart shows your last 6 months.</p></div>
+      <div class="f"><h3>🔔 Gentle reminder</h3><p>Forgot to add today's spending? You get one reminder in the evening, and a short summary of last month on the 1st.</p></div>
+      <div class="f"><h3>☁️ Your own Google Drive</h3><p>Optional backup with "Continue with Google": a Google Sheet of all expenses, folders for every month and week, bill photos and weekly summaries. The app can only see the files it creates.</p></div>
+      <div class="f"><h3>🔒 Private by design</h3><p>No ads and no account with us. Your data stays on your phone or in your own Google Drive. Optional fingerprint or Face ID lock.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center;padding:0 0 56px}
+.split img{width:min(100%,300px);border-radius:22px;display:block;margin:0 auto;box-shadow:0 8px 30px rgba(0,0,0,.12)}
+.split ul{padding-left:1.2em;color:var(--mut)}
+@media(max-width:760px){.split{grid-template-columns:1fr}}
+</style>
+<section>
+  <div class="wrap split">
+    <img src="img/budgets.jpg" alt="Budgets per category and a chart of the last 6 months">
+    <div>
+      <h2>Made to stay simple</h2>
+      <ul>
+        <li>English, සිංහල and Deutsch</li>
+        <li>Euro, dollar, pound, franc, rupee and more</li>
+        <li>Light and dark theme in 6 colours</li>
+        <li>Home screen widget with money left and a Scan button</li>
+        <li>CSV backup that works on both Android and iPhone</li>
+      </ul>
+      <p>Android app now; an iPhone version is on the way.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{background:var(--deep);color:#d8efeb;padding:32px 0;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+footer a{color:#fff}
+</style>
+<footer>
+  <div class="wrap">
+    <span>Expenses Tracker · made by Ravindu Samarasinghe</span>
+    <span><a href="privacy.html">Privacy policy</a> · <a href="mailto:dilanravindu98@gmail.com">dilanravindu98@gmail.com</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
